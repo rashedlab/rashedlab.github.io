@@ -102,7 +102,7 @@
  <li><a href="#aims">Aim and Scope</a></li>
  <li><a href="#topics">Call for Papers</a></li>
  <li><a href="#committee">Committee</a></li>
- <li><a href="#Invited">Invited Speakers</a></li>
+ <!-- <li><a href="#Invited">Invited Speakers</a></li> -->
  <li><a href="#format">Program</a></li>
  <li><a href="#format">Timeline</a></li>
  <li><a href="#contact">Contact</a></li>
@@ -229,58 +229,7 @@
 
 
 
- <!-- Invited Section -->
- <section id="Invited">
- <div class="container">
- <h2>Invited Speakers</h2>
- <div class="people-grid">
- <article class="person-card">
- <div class="speaker-profile">
- <img class="person-photo" src="https://lme.tf.fau.de/wp-content/uploads/2019/11/Andreas-Maier3_1MB-scaled-e1773673687830-300x300.jpg" alt="Andreas Maier" onerror="this.src='https://ui-avatars.com/api/?name=Andreas+Maier&size=256&background=2f6fa8&color=fff'">
- <h4>Andreas Maier</h4><p>FAU, Germany</p>
- <a href="https://lme.tf.fau.de/persons/andreas-maier/" target="_blank" rel="noopener">Homepage</a>
- </div>
- <div class="speaker-talk">
- <h3>From Aggregate Metrics to Patient-Level Risk: Measuring Trust in Medical Foundation Models</h3>
- <p><span class="talk-label">Abstract:</span> Foundation models promise reusable representations across medical imaging tasks, modalities, and institutions. Their scale, however, also amplifies a familiar problem: performance and safety are usually reported as population averages, whereas clinical decisions and privacy harms occur at the level of individual patients. This keynote argues that trustworthiness must therefore be established at the intended operating point and across the distribution of individual risk—not inferred from a single aggregate metric. We begin with the biometric information contained in medical data. In our work, patient identity could be recovered from chest radiographs with an area under the curve of 0.994, despite the removal of conventional identifiers. Related findings in pathological speech and fetal ultrasound show that this is not an isolated property of one modality. Models pretrained on such data must consequently be evaluated not only for diagnostic utility, but also for the identity information their representations retain. The same distinction between aggregate performance and individual behaviour appears in both clinical evaluation and privacy auditing. Classifiers with identical overall AU-ROC can differ substantially in the sensitivity and specificity range required for deployment. Conversely, membership-inference attacks may appear close to random when averaged over a dataset while achieving near-perfect success for particular patients. The number of highly exposed patients increases with model capacity, with underrepresented groups bearing disproportionate risk. An average, in other words, is not a safety property. This perspective leads to a constructive research programme. Targeted anonymisation, privacy-aware synthetic imaging, differential privacy, and federated learning demonstrate that privacy, utility, and fairness can be measured jointly rather than treated as abstract or necessarily opposing goals. Results from multimodal adaptation, retrieval and reasoning, and specialist vision-language curricula further show why evaluation must reflect the clinical task rather than generic model capability. Finally, I relate these measurements to FAU's joint role, with TUM and LMU, in the open, multimodal medical foundation model within the Bavarian KI-Basismodell-Initiative. Openness makes rigorous auditing possible. Medical foundation models should be treated as clinical instruments: accepted through evidence at the conditions of use, not trusted by declaration.</p>
- </div>
- </article>
- <article class="person-card">
- <div class="speaker-profile">
- <img class="person-photo" src="https://scst.sysu.edu.cn/sites/default/files/styles/image_style_2/public/%E6%93%8D%E6%99%93%E6%98%A5.jpg?itok=GqS-QQwV" alt="Xiaochun Cao" onerror="this.src='https://ui-avatars.com/api/?name=Xiaochun+Cao&size=256&background=2f6fa8&color=fff'">
- <h4>Xiaochun Cao</h4><p>Sun Yat-Sen University, China</p>
- <a href="https://scst.sysu.edu.cn/teacher/CaoXiaochun" target="_blank" rel="noopener">Homepage</a>
- </div>
- <div class="speaker-talk">
- <h3>Robustness and Interpretability of Visual Models</h3>
- <p><span class="talk-label">Abstract:</span> Most contemporary mainstream artificial intelligence models are heavily data-driven. Because the cardinalities of their domain and codomain sets do not match, these algorithms fail to satisfy the third condition of a well-posed problem, making them fundamentally ill-posed. In natural environments, they are highly vulnerable to complex environmental disturbances like smoke, rain, and haze, as well as intentional threats such as adversarial attacks and backdoor poisoning. Consequently, their robustness and interpretability face dual challenges. Starting from the feasibility of stable solutions and interpretability mechanisms in computer vision tasks, this presentation systematically explores the multiple threats and challenges visual models encounter in complex settings. The content covers traditional vulnerabilities—including adversarial examples, backdoor attacks, and physical camouflage—while highlighting our team's latest technical explorations in attribution mechanism modeling, counterfactual generation, and forward-perturbation assistance. Ultimately, this talk delivers comprehensive defense and performance enhancement strategies spanning the entire lifecycle from training to deployment.</p>
- </div>
- </article>
- <article class="person-card">
- <div class="speaker-profile">
- <img class="person-photo" src="https://www.eng.u-hyogo.ac.jp/faculty/chinou_professor/syoji_kobashi/img/img01.jpg" alt="Syoji Kobashi">
- <h4>Syoji Kobashi</h4><p>University of Hyogo, Japan</p>
- <a href="https://www.eng.u-hyogo.ac.jp/en/faculty/chinou_professor/syoji_kobashi/index.html" target="_blank" rel="noopener">Homepage</a>
- </div>
- <div class="speaker-talk">
- <h3>What Kind of AI Can We Trust in Clinical Practice? Scientific Reasoning and Explainable Intelligence for Medical Imaging</h3>
- <p><span class="talk-label">Abstract:</span> Recent advances in deep learning and foundation models have substantially improved the performance of medical image analysis. However, high predictive accuracy alone does not necessarily make an AI system trustworthy or clinically useful. In clinical practice, physicians need to understand not only what an AI system predicts, but also why the prediction is reasonable, under what conditions it may fail, and whether its reasoning is consistent with medical knowledge and the available evidence. In this talk, I will discuss the requirements for trustworthy medical AI from the perspective of clinical deployment. In particular, I will introduce our concept of scientific reasoning intelligence, in which AI systems are designed to evaluate diagnostic hypotheses through evidence, perturbation, and consistency rather than relying solely on learned statistical associations. Such an approach provides a framework for examining whether an AI decision is supported by medically meaningful image features and whether the conclusion remains stable when the underlying evidence is altered. Several examples from our medical imaging research will be presented, including diagnostic and prognostic analysis of radiographic and other clinical images. These studies illustrate practical challenges such as limited datasets, heterogeneous imaging conditions, temporal clinical information, anatomical variability, and discrepancies between model performance and clinically meaningful decision making. Finally, I will discuss how explainability, reasoning, uncertainty, and interaction with clinicians should be integrated into future medical foundation models. Trustworthy medical AI should not simply provide a highly accurate answer; it should provide evidence that enables clinicians to evaluate when and why that answer can be trusted.</p>
- </div>
- </article>
- <article class="person-card">
- <div class="speaker-profile">
- <img class="person-photo" src="https://sociocom.naist.jp/radnlp-2024/wp-content/uploads/sites/11/2024/04/radnlp_profile_hanaoka.png" alt="Shouhei Hanaoka">
- <h4>Shouhei Hanaoka</h4><p>University of Tokyo, Japan</p>
- <a href="https://www.u-tokyo.ac.jp/focus/en/people/people002897.html" target="_blank" rel="noopener">Homepage</a>
- </div>
- <div class="speaker-talk">
- <h3>What Kind of AI May We Distrust in Clinical Practice? Why Clinicians Trust AI Like Interns — Barely</h3>
- <p><span class="talk-label">Abstract:</span> Foundation models and deep learning systems for medical imaging report ever-higher benchmark performance, yet many clinicians remain hesitant to rely on them. This talk examines that hesitation not as technophobia, but as a rational response to what clinicians actually observe when AI enters the hospital. I will present real cases in which computer-aided detection systems missed lesions, revealing two disappointing patterns. First, the lesions missed by AI are strikingly similar to those missed by human readers — including lesions that are, in retrospect, large and clearly visible, the very kind that human perceptual errors are known to overlook. Such correlated errors are troubling: the value of a second reader rests on the independence of its mistakes, so an AI that stumbles exactly where humans stumble adds little sensitivity. Second, AI occasionally overlooks findings so conspicuous and clinically critical that the miss is simply inexcusable. This is why clinicians trust AI roughly as they trust first-year interns — barely: catastrophic mistakes cannot be ruled out. Worse, an intern can at least say "I am not sure — please help me," something today's AI still cannot. Building on these observations, I will discuss what clinicians truly ask of medical AI, and why it is not what leaderboards optimize for.</p>
- </div>
- </article>
- </div>
- </div>
- </section>
+
  
  <!-- Workshop Format Section -->
  <section id="format">
