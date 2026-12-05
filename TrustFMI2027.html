@@ -103,7 +103,7 @@
  <li><a href="#topics">Call for Papers</a></li>
  <li><a href="#committee">Committee</a></li>
  <!-- <li><a href="#Invited">Invited Speakers</a></li> -->
- <li><a href="#format">Program</a></li>
+ <!-- <li><a href="#format">Program</a></li> -->
  <li><a href="#format">Timeline</a></li>
  <li><a href="#contact">Contact</a></li>
  </ul>
@@ -231,81 +231,6 @@
 
 
  
- <!-- Workshop Format Section -->
- <section id="format">
- <div class="container">
- <h2>Program</h2>
-
- <style>
- /* Workshop program only: independent of the rest of the page. */
- #format .workshop-program { width:100%; border-collapse:collapse; margin:18px 0 24px; font-size:0.97rem; }
- #format .workshop-program th, #format .workshop-program td { padding:15px 16px; vertical-align:top; text-align:left; border-bottom:1px solid #dce4ed; }
- #format .workshop-program th { background:#eaf1f8; color:#193b61; font-weight:700; }
- #format .workshop-program .program-time { width:155px; white-space:nowrap; font-weight:700; color:#244d75; }
- #format .workshop-program .program-kind { display:block; font-weight:700; margin-bottom:4px; }
- #format .workshop-program .program-title { display:block; font-weight:600; line-height:1.5; }
- #format .workshop-program .program-speaker { display:block; margin-top:4px; color:#546578; }
-  #format .workshop-program .program-papers { margin:10px 0 0; padding-left:0; }
-  #format .workshop-program .program-entry + .program-entry { margin-top:14px; }
- #format .workshop-program .program-papers li { padding:4px 0 9px; line-height:1.45; }
- #format .workshop-program .paper-title { display:block; font-weight:600; }
- #format .workshop-program .paper-authors { display:block; color:#68798b; margin-top:2px; font-size:0.94em; }
- #format .workshop-program .to-be-added { color:#778594; font-style:italic; }
- @media (max-width:650px) {
- #format .workshop-program, #format .workshop-program tbody, #format .workshop-program tr, #format .workshop-program td { display:block; width:100%; box-sizing:border-box; }
- #format .workshop-program thead { display:none; }
- #format .workshop-program tr { border-bottom:1px solid #dce4ed; padding:8px 0; }
- #format .workshop-program td { border:0; padding:5px 12px; }
- #format .workshop-program .program-time { width:auto; }
-    }
- </style>
- <p>Detailed program:</p>
- <table class="workshop-program" aria-label="TrustFMI workshop detailed program">
- <thead><tr><th scope="col">Time</th><th scope="col">Session / Presentation</th></tr></thead>
- <tbody>
- <tr><td class="program-time">13:00 – 13:10</td><td><span class="program-kind">Opening Remarks</span></td></tr>
- <tr><td class="program-time">13:10 – 13:45</td><td><span class="program-kind">Invited Talk 1</span><span class="program-title">From Aggregate Metrics to Patient-Level Risk: Measuring Trust in Medical Foundation Models</span><span class="program-speaker">Andreas Maier (Friedrich-Alexander-Universität Erlangen-Nürnberg, Germany)</span></td></tr>
- <tr><td class="program-time">13:45 – 14:20</td><td><span class="program-kind">Invited Talk 2</span><span class="program-title">Robustness and Interpretability of Visual Models</span><span class="program-speaker">Xiaochun Cao (Sun Yat-Sen University, China)</span></td></tr>
- <tr><td class="program-time">14:20 – 15:20</td><td><span class="program-kind">Coffee Break &amp; Poster Session</span>
- <!-- Add or remove poster-paper <li> entries as needed. -->
- <div class="program-papers">
- <div class="program-entry"><span class="program-title">Plausible but Unimplantable: A Trustworthiness Audit of Shape Completion Foundation Models for Cranial Defect Reconstruction</span><span class="program-speaker">Marek Wodzinski (AGH University of Science and Technology, Poland)</span></div>
- <div class="program-entry"><span class="program-title">The Text Beside the Image: Detection, Utility and Leakage for Trustworthy Multimodal Medical Data and Beyond</span><span class="program-speaker">Siming Bayer (Friedrich-Alexander-Universität Erlangen-Nürnberg, Germany)</span></div>
- <div class="program-entry"><span class="program-title">Uncovering Frequency–Representation Relationships for Reliable OOD Detection in Medical Foundation Models</span><span class="program-speaker">Daniela Herrera (University of Twente, Netherlands)</span></div>
- <div class="program-entry"><span class="program-title">Bridging the Synthetic-to-Real Gap with Hierarchical Adaptation for Few-Shot Cryo-ET Subtomogram Classification</span><span class="program-speaker">Siddhant Bharadwaj (Columbia University, USA)</span></div>
- <div class="program-entry"><span class="program-title">Diagnostic-Language Dependence and Robustness in Multimodal Medical LLMs: A Controlled Benchmark for Visual Grounding and Spurious Sensitivity</span><span class="program-speaker">Ilina Mukherjee (The International School, Bangalore, India)</span></div>
- <div class="program-entry"><span class="program-title">VERITAS: Annotator-Aware Cross-Planar Consistency for Volumetric Medical Image Segmentation</span><span class="program-speaker">Mina Yousef (University of Hyogo, Japan)</span></div>
- <div class="program-entry"><span class="program-title">Protect the Decoder: Understanding and Mitigating Representation Drift in MedSAM</span><span class="program-speaker">Sounic Akkaraju (University of Twente, Netherlands)</span></div>
- <div class="program-entry"><span class="program-title">Anatomy-Guided Tooth Correspondence Learning for Landmark Annotation in Panoramic Dental Radiographs</span><span class="program-speaker">Nayoon Kwon (Yonsei University, South Korea)</span></div>
- <div class="program-entry"><span class="program-title">Learned Image-Metadata Fusion for Medical Image Retrieval</span><span class="program-speaker">Siham Daanouni (CY Cergy Paris Universite, France)</span></div>
- <div class="program-entry"><span class="program-title">Imaging Muscles Under Action Using Only RGB Videos</span><span class="program-speaker">Hao Yin (University of Science and Technology of China, China)</span></div>
- </div>
- </td></tr>
- <tr><td class="program-time">15:20 – 15:55</td><td><span class="program-kind">Invited Talk 3</span><span class="program-title">What Kind of AI Can We Trust in Clinical Practice? Scientific Reasoning and Explainable Intelligence for Medical Imaging</span><span class="program-speaker">Syoji Kobashi (University of Hyogo, Japan)</span></td></tr>
- <tr><td class="program-time">15:55 – 16:25</td><td><span class="program-kind">Oral Session 1</span>
- <!-- Add or remove Oral Session 1 papers here. -->
- <div class="program-papers">
- <div class="program-entry"><span class="program-title">Frozen Encoder Comparisons Depend on Lesion Size and Aggregation in BrainMRI</span><span class="program-speaker">Kang Hyun Young (Yonsei University, South Korea)</span></div>
- <div class="program-entry"><span class="program-title">Can You Trust the Benchmark? Stress-Testing the Evaluation of VLM-generated Radiology Image Captions</span><span class="program-speaker">Tabea M. G. Pakull (Universität Duisburg-Essen, Germany)</span></div>
- </div>
- </td></tr>
- <tr><td class="program-time">16:25 – 17:00</td><td><span class="program-kind">Invited Talk 4</span><span class="program-title">What Kind of AI May We Distrust in Clinical Practice? Why Clinicians Trust AI Like Interns — Barely</span><span class="program-speaker">Shouhei Hanaoka (University of Tokyo, Japan)</span></td></tr>
- <tr><td class="program-time">17:00 – 17:30</td><td><span class="program-kind">Oral Session 2</span>
- <!-- Add or remove Oral Session 2 papers here. -->
- <div class="program-papers">
- <div class="program-entry"><span class="program-title">Trusting MedSAM under Distribution Shift</span><span class="program-speaker">Sarvesh Angadi (University of Twente, Netherlands)</span></div>
- <div class="program-entry"><span class="program-title">Parameter-Efficient Adversarial Robustness for Promptable Medical Segmentation</span><span class="program-speaker">Yu-Hsuan Chiang (National Central University, Taiwan)</span></div>
- </div>
- </td></tr>
- <tr><td class="program-time">17:30 – 17:55</td><td><span class="program-kind">Panel Discussion</span><span class="program-title">Beyond Foundation Models: Building Reliable and Accountable Medical AI</span><span class="program-speaker"><strong>Panelist:</strong> Andreas Maier, Xiaochun Cao, Syoji Kobashi, Shouhei Hanaok and Naoto Yanai. <strong>Moderator:</strong> Essam Rashed</span></td></tr>
- <tr><td class="program-time">17:55 – 18:00</td><td><span class="program-kind">Closing Remarks and Award Announcement</span></td></tr>
- </tbody>
- </table>
- <p>Venue: Osaka International Convention Center (<a href="https://www.gco.co.jp/" target="_blank" rel="noopener">Grand Cube Osaka</a>), 10th Floor, Room 1004 (<a href="https://www.gco.co.jp/facilities/10f/" target="_blank" rel="noopener">floor map</a>)</p>
- </div>
- </section>
-
-
 
 
  <!-- Submssion -->
