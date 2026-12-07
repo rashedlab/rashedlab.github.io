@@ -3,7 +3,7 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <title>TrustFMI2026</title>
+ <title>TrustFMI2027</title>
  <link rel="stylesheet" href="/ACCV/style.css" />
  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
 
@@ -90,7 +90,34 @@
  padding: 0;
       }
     }
- </style>
+   /* History navigation dropdown */
+  header nav .history-menu { position: relative; }
+  header nav .history-menu .history-submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 1000;
+    min-width: 160px;
+    margin: 0;
+    padding: 6px 0;
+    list-style: none;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.2);
+  }
+  header nav .history-menu .history-submenu:not([hidden]) { display: block; }
+  header nav .history-menu .history-submenu li { display: block; margin: 0; padding: 0; }
+  header nav .history-menu .history-submenu a {
+    display: block;
+    padding: 10px 16px;
+    color: #2f6fa8;
+    white-space: nowrap;
+    text-decoration: none;
+  }
+  header nav .history-menu .history-submenu a:hover,
+  header nav .history-menu .history-submenu a:focus { background: #eef3f7; }
+</style>
 </head>
 <body>
  <!-- Header / Navigation -->
@@ -104,6 +131,13 @@
  <li><a href="#committee">Committee</a></li>
  <li><a href="#timeline">Timeline</a></li>
  <li><a href="#contact">Contact</a></li>
+ <li class="history-menu">
+   <a href="#history-menu" id="history-toggle" role="button" aria-expanded="false" aria-controls="history-menu">History</a>
+   <ul id="history-menu" class="history-submenu" hidden>
+     <li><a href="https://rashedlab.github.io/TrustFMI">TrustFMI2026</a></li>
+     <li><a href="https://erashed.weebly.com/ktfm.html">KTFM2025</a></li>
+   </ul>
+ </li>
  </ul>
  </nav>
  </div>
@@ -275,8 +309,31 @@
  <!-- Footer -->
  <footer>
  <div class="container">
- <p>© 2027 Workshop on Trustworthy Foundation Models in Medical Imaging. All rights reserved.</p>
+ <p>© 2026 Workshop on Trustworthy Foundation Models in Medical Imaging. All rights reserved.</p>
  </div>
  </footer>
+<script>
+(function () {
+  const toggle = document.getElementById('history-toggle');
+  const menu = document.getElementById('history-menu');
+  function setOpen(open) {
+    menu.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+  }
+  toggle.addEventListener('click', function (event) {
+    event.preventDefault();
+    setOpen(menu.hidden);
+  });
+  toggle.addEventListener('keydown', function (event) {
+    if (event.key === ' ') { event.preventDefault(); setOpen(menu.hidden); }
+  });
+  document.addEventListener('click', function (event) {
+    if (!toggle.parentElement.contains(event.target)) setOpen(false);
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && !menu.hidden) { setOpen(false); toggle.focus(); }
+  });
+})();
+</script>
 </body>
 </html>
