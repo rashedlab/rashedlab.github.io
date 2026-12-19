@@ -77,9 +77,17 @@
     "meta": "H. Holiel, E. A. Rashed, N. M. Salem, R. Hossam Elden. IEEE Novel Intelligent and Leading Emerging Sciences Conference (NILES2026), Giza, Egypt, 22-24 Oct. 2026.",
     "keywords": "",
     "links": [
+    {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/NILES71013.2026.11817650"
+      },
       {
-        "label": "PDF",
-        "url": "assets/publications/pdf/Heidi_Niles2026.pdf"
+        "label": "Link",
+        "url": "https://ieeexplore.ieee.org/document/11817650"
+      },
+      {
+        "label": "BibTex",
+        "url": "assets/publications/bibtex/Heidi2026.bib"
       }
     ]
   },
