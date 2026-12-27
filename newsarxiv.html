@@ -755,7 +755,7 @@
       if (!newsList) return;
 
       try {
-        const response = await fetch('arxiv/news26.json');
+        const response = await fetch('arxiv/news27.json');
         if (!response.ok) throw new Error('Failed to load news...');
 
         const newsItems = await response.json();
