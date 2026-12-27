@@ -749,10 +749,11 @@
     }
   </script>
 
-  <script>
+  
+   <script>
     async function loadNews() {
-      const newsList = document.getElementById('newsList2027');
-      if (!newsList) return;
+      const newsList2027 = document.getElementById('newsList2027');
+      if (!newsList2027) return;
 
       try {
         const response = await fetch('arxiv/news27.json');
@@ -761,7 +762,7 @@
         const newsItems = await response.json();
 
         if (!Array.isArray(newsItems) || newsItems.length === 0) {
-          newsList.innerHTML = `
+          newsList2027.innerHTML = `
             <div class="item">
               <div class="newsBody">
                 <div class="meta">No news available</div>
@@ -772,7 +773,7 @@
           return;
         }
 
-        newsList.innerHTML = newsItems.map(item => {
+        newsList2027.innerHTML = newsItems.map(item => {
           const imageHtml = item.image
             ? `
               <div class="newsThumb">
@@ -799,7 +800,7 @@
           `;
         }).join('');
       } catch (error) {
-        newsList.innerHTML = `
+        newsList2027.innerHTML = `
           <div class="item">
             <div class="newsBody">
               <div class="meta">Error</div>
